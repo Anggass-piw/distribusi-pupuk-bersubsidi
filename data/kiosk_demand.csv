@@ -1,0 +1,13 @@
+kiosk,lat,lon,demand_urea_ton,demand_npk_ton,priority
+Kios Binjai,3.6,98.48,180,110,1
+Kios Tebing Tinggi,3.33,99.16,140,90,2
+Kios Pematang Siantar,2.96,99.06,120,80,2
+Kios Medan Kota,3.58,98.68,160,100,1
+Kios Demak,-6.89,110.64,110,85,1
+Kios Kudus,-6.8,110.84,95,70,2
+Kios Magelang,-7.47,110.22,85,65,2
+Kios Solo,-7.57,110.82,130,95,1
+Kios Sidoarjo,-7.45,112.7,135,100,1
+Kios Malang,-7.98,112.63,120,85,2
+Kios Madiun,-7.63,111.52,100,80,2
+Kios Blitar,-8.1,112.16,90,70,2
